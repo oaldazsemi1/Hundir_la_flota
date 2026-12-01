@@ -1,6 +1,7 @@
 package edu.masanz.da;
 
 import java.util.Random;
+import java.util.Scanner;
 
 public class Barco {
     private int fila;
@@ -58,7 +59,20 @@ public class Barco {
             case 4 -> this.color = Util.VERDE ;
         }
 
+        Scanner teclado = new Scanner(System.in);
+        Integer.parseInt(String.valueOf(teclado));
 
+
+//        int estaEn(teclado){
+//            if (esVertical == true) {
+//                int posicionFinal = fila += longitud;
+//            }
+//            if (esVertical == false) {
+//                int posicionFinal = columna += longitud;
+//            }
+//        }
+
+        }
 
 
     }
